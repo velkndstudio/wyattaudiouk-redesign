@@ -1,0 +1,116 @@
+.info-page-background{
+
+
+   background-image: url(imgs/circuit_board.webp);
+    background-size: cover;
+    background-position: center;
+     background-attachment: fixed;
+
+    display: flex;
+    /* justify-content: center; */
+    /* align-items: center; */
+
+    min-height: calc(100vh - 180px);
+
+    
+}
+
+.info-page-container{
+
+    width: 100%;
+   min-height: 100%;
+    margin: 2%;
+    padding: 2%;
+    background-color: var(--backgroundDefault);
+display: flex;
+justify-content: center;
+align-items: center;
+flex-direction: column;
+   
+    
+}
+
+.info-page-title {
+    color: var(--textDefault);
+    font-family: agency;
+    font-size: 2rem;
+    text-transform: uppercase;
+     text-align: center;
+}
+
+.about-main {
+    color: var(--textDefault);
+    font-family: code;
+   font-size: 1rem;
+     text-align: center;
+     /* border: 3px solid var(--textHighlight); */
+     margin: 25px;
+}
+
+#about-tagline-1, #about-tagline-2{
+    font-family: agency;
+    font-size: 2rem;
+    text-transform: uppercase;
+}
+
+#about-tagline-2{
+    color: var(--textHighlight);
+}
+
+.info-page-text{
+    color: var(--textDefault);
+    font-family: code;
+    text-align: center;
+}
+
+.faq-header {
+    font-family: code;
+    text-transform: capitalize;
+    letter-spacing: normal;
+    font-size: 1rem;
+}
+
+#pedal-specific-faq-text{
+    color: var(--textDefault);
+    font-family: code;
+    text-align: center;
+}
+
+#contact-form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.contact-field {
+    font-family: code ;
+    color: var(--textDefault);
+    border: 2px solid var(--textDefault);
+    width: 500px;
+    height: 35px;
+    background-color: var(--backgroundGrey);
+}
+
+#contact-button {
+    border-radius: 0px;
+    border: 3px solid var(--textHighlight);
+    color: var(--textDefault);
+    font-family: code ;
+    background-color: var(--backgroundDefault);
+    padding: 10px;
+    margin: 10px;
+}
+
+#contact-button:hover {
+    background-color: var(--backgroundGrey);
+    cursor: pointer;
+}
+
+@media screen and (max-width: 768px) {
+    .contact-field {
+    
+    width: 80vw;
+   
+}
+}

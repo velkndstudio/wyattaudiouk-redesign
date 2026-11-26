@@ -1,0 +1,113 @@
+.pedal-page-background{
+
+
+   background-image: url(imgs/circuit_board.webp);
+    background-size: cover;
+    background-position: center;
+     background-attachment: fixed;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pedal-page-container{
+
+    width: 100%;
+   
+    margin: 2%;
+    padding: 2%;
+    background-color: var(--backgroundDefault);
+    
+}
+
+.pedal-main-container{
+
+   display: flex;
+   justify-content: space-around;
+   align-items: center;
+   flex-wrap: nowrap;
+   margin-bottom: 25px;
+   
+    
+  
+}
+
+
+
+.pedal-gallery {
+/* border: 1px solid white; */
+width: 350px;   
+}
+
+.pedal-main-info{
+/* border: 1px solid white; */
+width: 350px;
+}
+
+.pedal-title{
+   
+    color: var(--textDefault);
+    font-family: dune;
+    font-size: 4rem;
+    font-weight: 600;
+}
+
+@media screen and (max-width: 992px) {
+  .pedal-main-container{
+   flex-wrap: wrap;
+}
+.pedal-title{
+    margin-top: 10px;
+    font-size: 2.5rem;
+}
+
+.accordion-img {
+    display: none;
+}
+}
+
+.pedal-price{
+    color: var(--textDefault);
+    font-family: agency;
+    font-size: 2.5rem;
+    letter-spacing: 8px;
+    
+}
+
+.pedal-buy-now{
+    color: var(--textDefault);
+    border: 3px solid var(--textHighlight);
+    width: fit-content;
+    font-family: code;
+    text-transform: uppercase;
+    padding: 5px;
+    margin-top: 20px;
+     margin-bottom: 20px;
+   
+}
+
+
+
+
+
+.pedal-buy-now:hover{
+    background-color: var(--backgroundGrey);
+    cursor: pointer;
+}
+
+.pedal-description{
+    color: var(--textDefault);
+    font-family: code;
+}
+
+.buy-content {
+    display: flex;
+    justify-content: left;
+    flex-direction: column;
+    margin-bottom: 10px;
+}
+
+.open-arrow {
+        vertical-align: middle;
+}

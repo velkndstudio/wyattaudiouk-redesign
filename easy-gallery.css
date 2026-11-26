@@ -1,0 +1,45 @@
+.slider-container {
+  position: relative;
+  max-width: 100%;
+  margin: auto;
+  overflow: hidden;
+  
+}
+
+.slider {
+  display: flex;
+  transition: transform 0.4s ease-in-out;
+}
+
+.slide {
+  min-width: 100%;
+  box-sizing: border-box;
+}
+
+.slide img {
+  width: 100%;
+  display: block;
+  
+}
+
+button.prev, button.next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(0, 0, 0, 0.5);
+  color: var(--textHighlight);
+  border: 3px solid rgba(255, 255, 255, 0);
+  padding: 10px 10px;
+  cursor: pointer;
+  font-size: 32px;
+  user-select: none;
+  transition: background-color 0.2s;
+}
+
+button.prev { left: 10px; }
+button.next { right: 10px; }
+
+button:hover {
+  background-color: rgba(0, 0, 0, 0.8);
+  border: 3px solid var(--textHighlight);
+}
